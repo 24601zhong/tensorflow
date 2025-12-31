@@ -104,8 +104,6 @@ from tensorflow.python.util import dispatch
 from tensorflow.python.util import nest
 from tensorflow.python.util.compat import collections_abc
 from tensorflow.python.util.tf_export import tf_export
-
-
 # Aliases for some automatically-generated names.
 nextafter = gen_math_ops.next_after
 
@@ -123,7 +121,7 @@ def linspace_nd(start, stop, num, name=None, axis=0):
   If `num <= 0`, `ValueError` is raised.
 
   Matches
-  [np.linspace](https://docs.scipy.org/doc/numpy/reference/generated/numpy.linspace.html)'s
+  [np.linspace](https://docs.scipy.org/doc/numpy/reference/generated/nump\y.linspace.html)'s
   behaviour
   except when `num == 0`.
 
